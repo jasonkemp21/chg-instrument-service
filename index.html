@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CHG in-house instrument service</title>
-<meta name="claude:search" content="Draft website for CHG, a business that helps hospitals bring surgical instrument service in-house. A plain, document-style brief in black, white and yellow with a short summary, a comparison of OEM, ISO and in-house service incentives, a tray usage counter you can click through, an offsite repair decision diagram with a today and with-CHG toggle, a diagram of the in-house service loop, and lists of services and benefits. One-pager, business overview, pitch page.">
+<meta name="claude:search" content="Draft website for CHG, a business that helps hospitals bring surgical instrument service in-house. A plain, document-style brief in black, white and yellow with a market overview, a comparison of OEM, ISO and in-house service incentives, an offsite repair decision diagram with a today and with-CHG toggle, a diagram of the in-house service loop, and lists of deliverables and benefits. One-pager, business overview, pitch page.">
 <meta name="description" content="How surgical instrument repair works today, and the case for hospitals bringing instrument service in-house with CHG.">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="CHG: bringing surgical instrument service in-house">
@@ -51,9 +51,9 @@ svg{max-width:100%;height:auto;display:block}
   <div class="wrap top-in">
     <a class="name" href="#top">CHG</a>
     <nav aria-label="Sections">
-      <a href="#background">Background</a>
-      <a href="#problem-1">Problem 1</a>
-      <a href="#problem-2">Problem 2</a>
+      <a href="#market">Market conditions</a>
+      <a href="#service-volume">Service volume</a>
+      <a href="#complex-repairs">Complex repairs</a>
       <a href="#value">What CHG does</a>
       <a href="#outcome">Outcome</a>
     </nav>
@@ -105,18 +105,6 @@ svg{max-width:100%;height:auto;display:block}
   </div>
 </section>
 
-<section id="in-brief">
-  <div class="wrap">
-    <h2>In brief</h2>
-    <ul>
-      <li><strong>The landscape.</strong> Hospitals purchase instrument service from the original equipment manufacturer (OEM) or from an independent service organization (ISO). OEMs are incentivized to sell new instruments. ISOs are incentivized to sell repair volume.</li>
-      <li><strong>Problem 1.</strong> Outsourced service is costly; therefore hospitals process far fewer trays for service than they should, and maintenance becomes less strategic and more reactive.</li>
-      <li><strong>Problem 2.</strong> Vendor technicians often decide which instruments go offsite for repair, at a premium cost and without hospital oversight.</li>
-      <li><strong>The alternative.</strong> CHG enables hospitals to establish fully in-house surgical instrument service operations, removing external incentive conflicts, reducing overall service spend, and expanding the number of trays that can be proactively maintained.</li>
-    </ul>
-  </div>
-</section>
-
 <style>
 .cmp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 32px;margin-top:2rem}
 .cmp-col{display:grid;grid-template-rows:subgrid;grid-row:span 4;border-top:2px solid var(--ink);padding-top:.9rem}
@@ -126,121 +114,60 @@ svg{max-width:100%;height:auto;display:block}
 .cmp-row{border-top:1px solid var(--rule);padding:.75rem 0}
 .cmp-row span{display:block;font-size:.84rem;color:var(--muted)}
 .cmp-row p{margin:.1rem 0 0;font-weight:600;line-height:1.4}
-.defs{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.6rem 1.5rem}
-.defs dt{font-weight:700}
-.defs dd{margin:0}
 @media (max-width:760px){.cmp{grid-template-columns:1fr;gap:2rem}.cmp-col{grid-row:auto;grid-template-rows:none}}
-@media (max-width:520px){.defs{grid-template-columns:1fr;gap:0}.defs dd{margin-bottom:.7rem}}
 </style>
-<section id="background">
+<section id="market">
   <div class="wrap">
-    <h2>Background</h2>
-    <p>In the U.S., surgical instrument service is largely provided by original equipment manufacturers (OEMs) and independent service organizations (ISOs), each with structural incentives that influence service quality, turnaround time, and the overall cost to hospitals.</p>
+    <h2>Market conditions</h2>
+    <p>Hospitals acquire surgical instrument service from either the original equipment manufacturer (OEM) or an independent service organization (ISO). This service includes inspection to verify performance and safety, refurbishment involving sharpening, alignment, part replacement, and surface restoration, and repair to correct damage or malfunction. More complex, technology-laden repairs must be performed offsite at a vendor facility. These activities are intended to keep instruments procedure-ready and aligned with ISO&nbsp;13485.</p>
+    <p>The challenge is that OEMs are incentivized to sell new instruments, while ISOs are incentivized to maximize repair volume/service revenue. Outsourced surgical instrument service is costly regardless of vendor, so hospitals pull far fewer trays than they should for inspection and ultimately rely on a reactive instrument maintenance strategy. Further complicating matters, during the service visit vendor technicians often decide which instruments are sent offsite, with little to no oversight from hospital staff.</p>
+    <p>CHG's solution enables hospitals to establish fully in-house surgical instrument service operations, removing external incentive conflicts, reducing overall service spend, and expanding the number of trays that can be proactively maintained.</p>
 
     <figure>
       <div class="cmp">
         <div class="cmp-col">
-          <div class="cmp-head"><h3>OEM service model</h3><p>The manufacturer's service department.</p></div>
-          <div class="cmp-row"><span>Incentive</span><p>Sell new instruments rather than extend the life of existing ones</p></div>
+          <div class="cmp-head"><h3>OEM service model</h3><p>Typically tied to a surgical instrument purchase commitment</p></div>
+          <div class="cmp-row"><span>Incentive</span><p>Placement of new instruments</p></div>
           <div class="cmp-row"><span>Service emphasizes</span><p>Replacement over repair</p></div>
-          <div class="cmp-row"><span>Result for the hospital</span><p>Higher long-term costs</p></div>
+          <div class="cmp-row"><span>Result for the hospital</span><p>Higher long-term instrument costs</p></div>
         </div>
         <div class="cmp-col">
-          <div class="cmp-head"><h3>ISO service model</h3><p>Independent, works across multiple brands, often more flexible than OEMs.</p></div>
-          <div class="cmp-row"><span>Incentive</span><p>Service revenue</p></div>
-          <div class="cmp-row"><span>Service emphasizes</span><p>Repair volume</p></div>
+          <div class="cmp-head"><h3>ISO service model</h3><p>Independent, works across multiple brands, often more flexible than OEMs</p></div>
+          <div class="cmp-row"><span>Incentive</span><p>Company's service revenue</p></div>
+          <div class="cmp-row"><span>Service emphasizes</span><p>Repair volume and in some cases on-site replacement</p></div>
           <div class="cmp-row"><span>Result for the hospital</span><p>Higher total service spend</p></div>
         </div>
         <div class="cmp-col ours">
-          <div class="cmp-head"><h3>In-house, with CHG</h3><p>Hospital-managed, with its own technicians and repair lab.</p></div>
-          <div class="cmp-row"><span>Incentive</span><p>The hospital's own: safe, working, available instruments</p></div>
-          <div class="cmp-row"><span>Service emphasizes</span><p>Usage-driven maintenance, offsite repair only when warranted</p></div>
-          <div class="cmp-row"><span>Result for the hospital</span><p>Lower surgical instrument total cost of ownership</p></div>
+          <div class="cmp-head"><h3>In-house, with CHG</h3><p>Hospital-managed</p></div>
+          <div class="cmp-row"><span>Incentive</span><p>Achieve the hospital's goals</p></div>
+          <div class="cmp-row"><span>Service emphasizes</span><p>Quality, usage-driven maintenance, improved offsite repair management</p></div>
+          <div class="cmp-row"><span>Result for the hospital</span><p>Lower surgical instrumentation total cost of ownership</p></div>
         </div>
       </div>
     </figure>
+  </div>
+</section>
 
-    <h3>What "service" includes</h3>
-    <p>Surgical instrument service encompasses several essential activities that ensure instruments remain safe, functional, and compliant:</p>
-    <dl class="defs">
-      <dt>Inspection</dt><dd>Verifying that instruments meet performance and safety requirements.</dd>
-      <dt>Refurbishment</dt><dd>Includes sharpening, alignment, part replacement, and surface restoration.</dd>
-      <dt>Repair</dt><dd>Correcting damage or malfunction to restore proper function.</dd>
-    </dl>
-    <p>These activities keep instruments procedure-ready and aligned with quality standards such as ISO&nbsp;13485, the medical device quality standard.</p>
+<section id="service-volume">
+  <div class="wrap">
+    <h2>Insufficient service volume leads to reactive break/fix management</h2>
+    <h3>How tray usage should drive service</h3>
+    <p>Surgical instruments are organized into procedure-specific trays, e.g. a "total knee" tray for orthopedic surgery, and can contain anywhere from a dozen to over one hundred instruments.</p>
+    <p>Most hospitals use surgical instrument tray tracking systems that record:</p>
+    <ul>
+      <li>Instrument lists and descriptions</li>
+      <li>Sterilization instructions</li>
+      <li>Physician preferences</li>
+      <li>Storage locations</li>
+      <li><strong>Tray usage counts</strong></li>
+    </ul>
+    <p>Usage data should drive preventive maintenance. However, hospitals report that service frequency is not based on usage-driven preventive maintenance. Instead, frequency is oftentimes constrained by the financial cost of outsourced service, leading to deferred maintenance, higher failure rates, and increased long-term expense.</p>
   </div>
 </section>
 
 <style>
 .side{position:sticky;top:20px}
-.ctr{border:1px solid var(--ink);padding:20px}
-.ctr p{margin:0;max-width:none}
-.ctr-title{font-weight:700}
-.ctr-title span{font-weight:400;color:var(--muted)}
-.num{display:flex;align-items:baseline;gap:.75rem;margin-top:.9rem}
-.num output{font-size:4rem;font-weight:700;line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.num span{color:var(--muted);font-size:.95rem;line-height:1.4}
-.segs{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;margin-top:1rem}
-.segs i{height:14px;background:var(--rule);transition:background .15s}
-.segs i.on{background:var(--mark)}
-.ctr[data-state="due"] .segs i.on,.ctr[data-state="over"] .segs i.on{background:var(--flag)}
-.ctr .status{font-weight:700;margin-top:1rem}
-.ctr[data-state="due"] .status,.ctr[data-state="over"] .status{color:var(--flag)}
-.ctr .note{color:var(--muted);font-size:.95rem;line-height:1.5;margin-top:.3rem;min-height:4.6em}
-.ctr-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:.9rem}
-.btn{font:600 .95rem/1.2 var(--font);padding:.7rem 1.1rem;border:1px solid var(--ink);border-radius:4px;background:var(--ink);color:var(--bg);cursor:pointer}
-.btn.alt{background:transparent;color:var(--ink)}
-.btn:disabled{opacity:.35;cursor:not-allowed}
-.ctr .foot{font-size:.875rem;color:var(--muted);margin-top:1rem;padding-top:.75rem;border-top:1px solid var(--rule)}
-.analogy{margin-top:1.25rem}
-.analogy p{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin:.35rem 0 0;max-width:none;font-weight:600;line-height:1.3}
-.analogy p span:last-child{text-align:right}
-.analogy .then{color:var(--muted)}
 @media (max-width:880px){.side{position:static}}
-</style>
-<section id="problem-1">
-  <div class="wrap">
-    <h2>Problem 1: Insufficient service volume leads to reactive management</h2>
-    <div class="cols">
-      <div>
-        <p>The number of trays hospitals send for service is typically far below what is required, resulting in a reactive rather than proactive maintenance approach.</p>
-        <h3>How tray usage should drive service</h3>
-        <p>Surgical instruments are organized into procedure-specific trays, such as a "total knee" tray for orthopedic surgery, containing anywhere from a dozen to over one hundred instruments.</p>
-        <p>Most hospitals use surgical instrument tracking systems that record:</p>
-        <ul>
-          <li>Instrument lists and descriptions</li>
-          <li>Sterilization instructions</li>
-          <li>Physician preferences</li>
-          <li>Storage locations</li>
-          <li><strong>Tray usage counts</strong></li>
-        </ul>
-        <p>Usage data should drive preventive maintenance. For example: after 10 uses, flag the total knee tray for inspection, refurbishment, or repair.</p>
-        <p>However, hospitals report that service frequency is not based on usage-driven preventive maintenance. Instead, it is constrained by the financial cost of outsourced service, leading to deferred maintenance, higher failure rates, and increased long-term expense.</p>
-      </div>
-
-      <div class="side">
-        <div class="ctr" id="counter" data-state="ok">
-          <p class="ctr-title">Total knee tray <span>(example)</span></p>
-          <div class="num"><output id="useCount" for="logCase serviceTray">7</output><span>uses since last service.<br>Service is due at 10.</span></div>
-          <div class="segs" id="segs" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
-          <p class="status" id="status" role="status">In rotation</p>
-          <p class="note" id="ctrNote">Log a few cases. At 10 uses the tray is flagged for inspection, refurbishment, or repair.</p>
-          <div class="ctr-actions">
-            <button class="btn" id="logCase" type="button">Log a case</button>
-            <button class="btn alt" id="serviceTray" type="button" disabled>Service the tray</button>
-          </div>
-          <p class="foot">Times serviced: <span id="svcCount">0</span></p>
-        </div>
-        <div class="analogy">
-          <p class="then"><span>Miles</span><svg width="40" height="12" viewBox="0 0 40 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h37M33 1l5 5-5 5"/></svg><span>Oil change</span></p>
-          <p><span>Instrument usage</span><svg width="40" height="12" viewBox="0 0 40 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h37M33 1l5 5-5 5"/></svg><span>Instrument service</span></p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
 .seg{display:inline-flex;border:1px solid var(--ink);border-radius:4px;overflow:hidden;margin-bottom:1.1rem}
 .seg button{font:600 .9rem/1.2 var(--font);padding:.55rem 1rem;border:0;background:transparent;color:var(--ink);cursor:pointer}
 .seg button+button{border-left:1px solid var(--ink)}
@@ -259,12 +186,11 @@ svg{max-width:100%;height:auto;display:block}
 .flow[data-state="chg"] .t-res{font-weight:600}
 .flow[data-state="today"] .s-chg,.flow[data-state="chg"] .s-today{display:none}
 </style>
-<section id="problem-2">
+<section id="complex-repairs">
   <div class="wrap">
-    <h2>Problem 2: Vendor technicians often decide what goes offsite</h2>
+    <h2>Complex repairs need more effective management</h2>
     <div class="cols">
       <div>
-        <h3>Why some repairs are sent offsite</h3>
         <p>More complex repairs require specialized machinery, advanced tooling, or proprietary parts. As a result, OEMs and ISOs route these instruments to national repair centers or regional hubs, where precision welding, optical alignment, and custom part fabrication can be performed. These capabilities are not feasible in mobile labs or hospital-based workstations.</p>
         <p>In many hospitals, vendor technicians independently determine which instruments require offsite repair, without hospital oversight or standardized criteria. This creates several challenges:</p>
         <ul>
@@ -273,7 +199,6 @@ svg{max-width:100%;height:auto;display:block}
           <li><strong>Workflow disruption.</strong> Sending instruments offsite reduces tray availability and increases the risk of case delays.</li>
           <li><strong>Limited transparency.</strong> Hospitals often lack detailed justification for offsite decisions, making cost-effectiveness difficult to evaluate.</li>
         </ul>
-        <p>Industry patterns show that vendors prioritize their own operational efficiency and revenue streams rather than the hospital's cost-containment goals.</p>
       </div>
 
       <figure class="flow side" id="flow" data-state="today">
@@ -355,7 +280,7 @@ svg{max-width:100%;height:auto;display:block}
           <rect class="bx" x="100" y="44" width="160" height="40" rx="4"/>
           <text class="t-b" x="180" y="69" text-anchor="middle">Operating rooms</text>
           <text x="213" y="106">used trays</text>
-          <text x="147" y="106" text-anchor="end">ready trays</text>
+          <text x="147" y="106" text-anchor="end">processed trays</text>
           <rect class="bx" x="100" y="122" width="160" height="50" rx="4"/>
           <text class="t-b" x="180" y="143" text-anchor="middle">Sterile processing</text>
           <text class="t-s" x="180" y="161" text-anchor="middle">tracks tray usage</text>
@@ -370,7 +295,7 @@ svg{max-width:100%;height:auto;display:block}
           <text class="t-s" x="180" y="378" text-anchor="middle">hiring and training, replacement parts,</text>
           <text class="t-s" x="180" y="394" text-anchor="middle">complex offsite repairs, ongoing guidance</text>
         </svg>
-        <figcaption>Service becomes a loop inside the hospital. Usage sends trays to the lab, and the lab returns them ready.</figcaption>
+        <figcaption>Service becomes a loop inside the hospital. Inspection and preventive maintenance volume is expanded while hospital costs are held neutral or reduced.</figcaption>
       </figure>
     </div>
 
@@ -379,10 +304,10 @@ svg{max-width:100%;height:auto;display:block}
         <h3>Deliverables</h3>
         <ul>
           <li>Technician hiring, training, and competency validation</li>
-          <li>Establishment of a dedicated surgical instrument repair lab</li>
+          <li>Establishment of a dedicated surgical instrument repair lab (mobile/fixed)</li>
           <li>Seamless transition from existing OEM/ISO service models</li>
           <li>Access to best-in-class new replacement parts</li>
-          <li>Complex, offsite repair work performed correctly at competitive prices</li>
+          <li>High-quality, competitively priced complex offsite repair work</li>
         </ul>
       </div>
       <div>
@@ -413,46 +338,11 @@ svg{max-width:100%;height:auto;display:block}
   </div>
 </section>
 <footer class="end">
-  <div class="wrap"><p>Draft. The tray counter uses example values, not hospital data.</p></div>
+  <div class="wrap"><p>Draft.</p></div>
 </footer>
 
 <script>
 (function () {
-  var LIMIT = 10, uses = 7, services = 0;
-  var card = document.getElementById('counter');
-  var out = document.getElementById('useCount');
-  var segs = Array.prototype.slice.call(document.querySelectorAll('#segs i'));
-  var status = document.getElementById('status');
-  var note = document.getElementById('ctrNote');
-  var logBtn = document.getElementById('logCase');
-  var svcBtn = document.getElementById('serviceTray');
-  var svcOut = document.getElementById('svcCount');
-
-  function render(justServiced) {
-    out.textContent = String(uses);
-    segs.forEach(function (s, i) { s.className = i < Math.min(uses, LIMIT) ? 'on' : ''; });
-    var state = uses < LIMIT ? 'ok' : (uses === LIMIT ? 'due' : 'over');
-    card.setAttribute('data-state', state);
-    svcBtn.disabled = uses < LIMIT;
-    svcOut.textContent = services;
-    if (state === 'ok') {
-      status.textContent = justServiced ? 'Serviced and back in rotation' : 'In rotation';
-      note.textContent = justServiced
-        ? 'Inspected, refurbished, and repaired in the hospital lab. The count starts again from zero.'
-        : 'Log a few cases. At 10 uses the tray is flagged for inspection, refurbishment, or repair.';
-    } else if (state === 'due') {
-      status.textContent = 'Flagged for service';
-      note.textContent = 'Usage has reached the service point. With an in-house lab, the tray goes for inspection, refurbishment, or repair now.';
-    } else {
-      var past = uses - LIMIT;
-      status.textContent = 'Overdue by ' + past + (past === 1 ? ' use' : ' uses');
-      note.textContent = 'This is deferred maintenance. The tray stays in use while service waits, which is what happens when cost sets the schedule.';
-    }
-  }
-
-  logBtn.addEventListener('click', function () { if (uses < 99) { uses += 1; } render(false); });
-  svcBtn.addEventListener('click', function () { uses = 0; services += 1; render(true); });
-
   var flow = document.getElementById('flow');
   var toggles = Array.prototype.slice.call(flow.querySelectorAll('.seg button'));
   toggles.forEach(function (b) {
