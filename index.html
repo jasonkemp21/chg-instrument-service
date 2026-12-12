@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CHG in-house instrument service</title>
-<meta name="claude:search" content="Draft website for CHG, a business that helps hospitals bring surgical instrument service in-house. A plain, document-style brief in black, white and yellow with a market overview, a comparison of OEM, ISO and in-house service incentives, an offsite repair decision diagram with a today and with-CHG toggle, a diagram of the in-house service loop, and lists of deliverables and benefits. One-pager, business overview, pitch page.">
+<meta name="claude:search" content="Draft website for CHG, a business that helps hospitals bring surgical instrument service in-house. A plain, document-style brief in black, white and yellow with black-and-white photos of surgical instruments, a market overview, a comparison of OEM, ISO and in-house service incentives, an offsite repair decision diagram with a today and with-CHG toggle, a diagram of the in-house service loop, and lists of deliverables and benefits. One-pager, business overview, pitch page.">
 <meta name="description" content="How surgical instrument repair works today, and the case for hospitals bringing instrument service in-house with CHG.">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="CHG: bringing surgical instrument service in-house">
@@ -32,7 +32,7 @@ section{padding-block:clamp(40px,6vw,64px);border-top:1px solid var(--rule)}
 .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:clamp(32px,6vw,80px);align-items:start}
 h2+.cols{margin-top:1.5rem}h2+.cols>div>:first-child{margin-top:0}
 figure{margin:0}figcaption{font-size:.875rem;line-height:1.5;color:var(--muted);margin-top:.75rem}
-svg{max-width:100%;height:auto;display:block}
+svg,img{max-width:100%;height:auto;display:block}
 @media (max-width:880px){.cols{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -64,8 +64,6 @@ svg{max-width:100%;height:auto;display:block}
 .intro{border-top:0;padding-top:clamp(28px,5vw,56px)}
 .intro .cols{align-items:center}
 .intro p{font-size:1.15rem;line-height:1.6;margin-top:1.25rem}
-.tray{max-width:380px}
-.tray .ins{fill:var(--bg)}
 .hl{background:linear-gradient(transparent 58%,color-mix(in srgb,var(--mark) 45%,transparent) 58%)}
 </style>
 <section class="intro">
@@ -74,34 +72,7 @@ svg{max-width:100%;height:auto;display:block}
       <h1>Bringing surgical instrument service capabilities <span class="hl">in-house</span></h1>
       <p>CHG collaborates with state and regional healthcare organizations to insource essential surgical instrument service capabilities, enabling higher-quality service delivery, more efficient workflows, consistent process standards, improved quality assurance, and meaningful reductions in annual operating expenses.</p>
     </div>
-    <svg class="tray" viewBox="0 0 440 300" role="img" aria-label="Line drawing of a surgical instrument tray holding a hemostat, forceps, a scalpel, a mallet, a retractor and an osteotome">
-      <defs>
-        <pattern id="perf" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.5" fill="currentColor" opacity=".2"/></pattern>
-      </defs>
-      <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M22 118h-6a8 8 0 0 0-8 8v48a8 8 0 0 0 8 8h6"/>
-        <path d="M418 118h6a8 8 0 0 1 8 8v48a8 8 0 0 1-8 8h-6"/>
-        <rect x="22" y="22" width="396" height="256" rx="20"/>
-        <rect x="36" y="36" width="368" height="228" rx="10" fill="url(#perf)" stroke-width="1.1"/>
-        <circle class="ins" cx="72" cy="232" r="11"/>
-        <circle class="ins" cx="98" cy="232" r="11"/>
-        <path d="M74 221L85 130L88 62"/>
-        <path d="M96 221L85 130L82 62"/>
-        <path d="M77 204h16"/>
-        <circle cx="85" cy="130" r="3" fill="currentColor"/>
-        <path d="M146 60L138 244"/>
-        <path d="M146 60L154 244"/>
-        <path d="M141 150h10M140.5 162h11M140 174h12"/>
-        <rect class="ins" x="190" y="110" width="9" height="134" rx="4.5"/>
-        <path class="ins" d="M190 110V84c0-18 9-20 9-2v28"/>
-        <rect class="ins" x="228" y="58" width="52" height="34" rx="6"/>
-        <rect class="ins" x="249.5" y="92" width="9" height="152" rx="4.5"/>
-        <path d="M342 66h-10q-14 0-14 14v154q0 12-12 12h-4" stroke-width="4.5"/>
-        <rect class="ins" x="366" y="150" width="11" height="94" rx="5.5"/>
-        <path d="M371.5 150V96"/>
-        <path class="ins" d="M364 96h15l-2-30h-11z"/>
-      </g>
-    </svg>
+    <img src="images/instrument-stand.jpg" width="1200" height="800" alt="Surgical instruments laid out on a draped instrument stand: forceps, scissors, retractors, a scalpel and a set of clamps">
   </div>
 </section>
 
@@ -151,6 +122,8 @@ svg{max-width:100%;height:auto;display:block}
 <section id="service-volume">
   <div class="wrap">
     <h2>Insufficient service volume leads to reactive break/fix management</h2>
+    <div class="cols">
+      <div>
     <h3>How tray usage should drive service</h3>
     <p>Surgical instruments are organized into procedure-specific trays, e.g. a "total knee" tray for orthopedic surgery, and can contain anywhere from a dozen to over one hundred instruments.</p>
     <p>Most hospitals use surgical instrument tray tracking systems that record:</p>
@@ -162,6 +135,9 @@ svg{max-width:100%;height:auto;display:block}
       <li><strong>Tray usage counts</strong></li>
     </ul>
     <p>Usage data should drive preventive maintenance. However, hospitals report that service frequency is not based on usage-driven preventive maintenance. Instead, frequency is oftentimes constrained by the financial cost of outsourced service, leading to deferred maintenance, higher failure rates, and increased long-term expense.</p>
+      </div>
+      <img src="images/clamps.jpg" width="1000" height="1250" loading="lazy" alt="Close-up of surgical clamps and forceps resting on a surgical drape">
+    </div>
   </div>
 </section>
 
@@ -332,13 +308,18 @@ svg{max-width:100%;height:auto;display:block}
 <section id="outcome">
   <div class="wrap">
     <h2>Outcome</h2>
+    <div class="cols">
+      <div>
     <p>Hospitals that partner with CHG establish a new core competency they can leverage for years to come, supported by a trusted organization that remains available for ongoing guidance, optimization, and technical expertise.</p>
     <h3>Contact</h3>
     <p>Name, phone and email to be added.</p>
+      </div>
+      <img src="images/hemostats.jpg" width="1200" height="800" loading="lazy" alt="Hemostats and a scalpel handle laid out on a draped tray">
+    </div>
   </div>
 </section>
 <footer class="end">
-  <div class="wrap"><p>Draft.</p></div>
+  <div class="wrap"><p>Draft. Photos by Jonathan Borba and César Badilla Miranda on Unsplash.</p></div>
 </footer>
 
 <script>
